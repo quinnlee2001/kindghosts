@@ -149,6 +149,11 @@ footer .hubline a{display:inline-flex;align-items:center;min-height:44px;padding
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.gate{transition:none}.lamps i{transition:none}}
 /* 본문은 양쪽 맞춤(2026-12-07 제작자). 가운데·오른쪽으로 둔 곳은 그대로다 */
 body{text-align:justify}
+.bonds{list-style:none;margin:1rem 0 .6rem;padding:0;display:flex;flex-wrap:wrap;gap:.35rem}
+.bonds li{flex:1 1 0;min-width:4.2rem;display:flex;flex-direction:column;align-items:center;padding:.55rem .2rem .45rem;background:var(--night3);border:1px solid var(--line);border-top:3px solid var(--lamp)}
+.bonds .em{font-size:1.7rem;line-height:1.2}
+.bonds .nm{font-size:.86rem;margin-top:.2rem;color:var(--sub)}
+.key{font-size:.95rem;color:var(--sub)}
 </style>
 </head>
 <body>
@@ -192,6 +197,7 @@ body{text-align:justify}
   <a href="#people">등장인물</a>
   <a href="#start">통행 신고</a>
   <a href="#numbers">상태창</a>
+  <a href="#bonds">관계</a>
   <a href="#play">할 수 있는 일</a>
   <span class="play" aria-disabled="true">크랙 공개 예정</span>
 </nav>
@@ -523,7 +529,7 @@ body{text-align:justify}
             <div><dt>소문</dt><dd><s>비 오는 밤 달못 앞에 빈 차로 서 있는 택시</s></dd></div>
             <div><dt>실제</dt><dd class="blank">직접 물어보세요</dd></div>
           </dl>
-          <p class="say">"손님, 내가 말이야, 이 동네 밤길은 눈 감고도 가. 감지는 않아."</p>
+          <p class="say">"그건 그렇고 손님, 이 동네 밤길은 내가 눈 감고도 가. 감지는 않아."</p>
         </div>
       </article>
       <article class="card" data-id="okhaedeun">
@@ -562,7 +568,7 @@ body{text-align:justify}
             <div><dt>소문</dt><dd><s>경비실에 사는 귀신</s></dd></div>
             <div><dt>실제</dt><dd class="blank">직접 물어보세요</dd></div>
           </dl>
-          <p class="say">"실례합니다. 순찰 중입니다. 놀라셨다면 죄송합니다. 제가 더 놀랐습니다."</p>
+          <p class="say">"금일 02시 40분, 순찰 중 인원 1명 발견. 사유, 확인 중입니다."</p>
         </div>
       </article>
     </div>
@@ -617,6 +623,15 @@ body{text-align:justify}
       </dl>
     </div>
   </div>
+</section>
+
+<section id="bonds">
+  <h2><small>관계의 변화</small>마음은 이모지 하나로</h2>
+  <p>상태창의 [인연] 줄에는 만난 사람마다 이모지가 하나씩 붙습니다. 그 사람이 당신을 보는 마음입니다. 처음엔 사람마다 다르게, 대개 경계나 탐색이나 중립에서 시작합니다. 말이나 선물로는 움직이지 않고, 밤길의 곤란을 같이 넘기거나 비밀을 나누거나 약속을 지킬 때 한 칸씩 달라집니다. 하루에 한 칸까지입니다.</p>
+  <ol class="bonds"><li><span class="em">😡</span><span class="nm">적대</span></li><li><span class="em">😒</span><span class="nm">냉담</span></li><li><span class="em">🔒</span><span class="nm">경계</span></li><li><span class="em">🤔</span><span class="nm">탐색</span></li><li><span class="em">😐</span><span class="nm">중립</span></li><li><span class="em">🙂</span><span class="nm">호감</span></li><li><span class="em">🤝</span><span class="nm">신뢰</span></li><li><span class="em">😳</span><span class="nm">연모</span></li><li><span class="em">🥰</span><span class="nm">사랑</span></li></ol>
+  <p class="key">🗝️ 이 사람은 당신에게 숨겨 둔 얼굴을 보였습니다. 한 번 붙으면 떨어지지 않고, 연모 위로는 이 열쇠가 있어야 오릅니다.</p>
+  <pre>[인연]: 아란🙂｜말년🤔｜길보배🤝🗝️</pre>
+  <p class="cap">엔딩은 열 가지이고 100턴쯤부터 열립니다.</p>
 </section>
 
 <section id="play">

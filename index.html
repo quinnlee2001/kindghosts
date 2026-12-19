@@ -110,6 +110,9 @@ ul.spots .rm.you span{border-color:var(--sub);color:var(--sub)}
 .ph{flex:none;width:4.4rem;height:5.6rem;display:flex;align-items:center;justify-content:center;background:var(--night);background-size:cover;background-position:50% 12%;border:1px solid var(--c)}
 .ph span{font-family:'Jua',sans-serif;font-size:2.1rem;color:var(--c)}
 .ph.has span{display:none}
+.card:has(.pic){flex-direction:column}.card .pic{display:block;width:100%;height:auto;border:1px solid var(--c)}
+.thumb{margin:1.4rem auto 0;width:min(100%,17rem)}.thumb img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+ul.spots .strip{display:block;width:calc(100% + 1.7rem);height:4.6rem;object-fit:cover;margin:-.75rem -.85rem .55rem;border-bottom:1px solid var(--line)}
 .cb{min-width:0;flex:1}
 .card h4{font-size:1.15rem}
 .card h4 small{font-size:.82rem;color:var(--sub);margin-left:.2rem}
@@ -185,6 +188,7 @@ body{text-align:justify}
     <li><b>16</b>남주 후보</li>
     <li><b>10</b>엔딩</li>
   </ul>
+  <figure class="thumb"><img src="images/thumb.webp" width="720" height="1080" alt="썸네일: 가로등 아래 골목의 다홍과 제목"></figure>
 </header>
 
 <div class="lamps" id="lamps" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
@@ -264,21 +268,21 @@ body{text-align:justify}
 <section id="places">
   <h2><small>다니실 곳</small>열다섯 곳과 도는 소문</h2>
   <ul class="spots">
-    <li><b>골목</b><p>가로등이 셋에 하나만 켜진 긴 골목. 큰길까지 걸어서 십이 분</p><p class="rm"><span>소문</span>마스크 쓴 여자가 묻는다</p></li>
-    <li><b>밤마실</b><p>골목 끝 공터의 주황 천막 포장마차. 밤 사람과 밤손님이 다 옵니다</p><p class="rm"><span>소문</span>그 집 어묵을 먹으면 귀신이 보인다</p></li>
-    <li><b>한밤아파트</b><p>스무 해 된 십오 층 복도식 아파트. 승강기는 한 대</p><p class="rm"><span>소문</span>혼자 탔는데 정원 초과 벨이 울린다. 창밖에 흰 옷의 총각이 선다</p></li>
-    <li><b>공원</b><p>작은 근린공원과 끝 칸이 늘 잠긴 화장실</p><p class="rm"><span>소문</span>끝 칸에서 휴지 색을 묻는다</p></li>
-    <li><b>달못</b><p>동네 끝의 못. &#x27;수영 금지&#x27; 팻말</p><p class="rm"><span>소문</span>손이 발목을 잡는다</p></li>
-    <li><b>강변로</b><p>강을 따라 난 자동차 길과 갓길</p><p class="rm"><span>소문</span>선글라스 쓴 남자가 손을 흔든다</p></li>
-    <li><b>뒷산</b><p>등산로 입구와 가로등 하나, 약수터</p><p class="rm"><span>소문</span>아는 목소리가 이름을 부른다</p></li>
-    <li><b>초소</b><p>뒷산 아래 공사장 옆에 남은 옛 초소</p><p class="rm"><span>소문</span>새벽 두 시에 암구호를 묻는다</p></li>
-    <li><b>새벽의원</b><p>동네의 작은 병원. 삼 층이 밤 병동</p><p class="rm"><span>소문</span>빈 병실에서 호출벨이 울린다</p></li>
-    <li><b>공중전화</b><p>동네에 하나 남은 전화 부스와 빨간 우체통</p><p class="rm"><span>소문</span>밤마다 혼자 울린다. 받으면 안 된다</p></li>
-    <li><b>구둣방</b><p>낮에는 닫혀 있고 밤에 불이 켜지는 구둣방 골목</p><p class="rm"><span>소문</span>문밖의 신발을 가져간다</p></li>
-    <li><b>지구대</b><p>야심지구대</p><p class="rm"><span>소문</span>귀신도 데려간다는 순경이 있다</p></li>
-    <li><b>방송실</b><p>주민센터 옥상의 마을 라디오 &#x27;야심한 밤에&#x27;</p><p class="rm"><span>소문</span>세 시 삼십삼 분의 사연은 산 사람 것이 아니다</p></li>
+    <li><img class="strip" src="images/places/golmok.webp" alt="" loading="lazy" width="1280" height="256"><b>골목</b><p>가로등이 셋에 하나만 켜진 긴 골목. 큰길까지 걸어서 십이 분</p><p class="rm"><span>소문</span>마스크 쓴 여자가 묻는다</p></li>
+    <li><img class="strip" src="images/places/bammasil.webp" alt="" loading="lazy" width="1280" height="256"><b>밤마실</b><p>골목 끝 공터의 주황 천막 포장마차. 밤 사람과 밤손님이 다 옵니다</p><p class="rm"><span>소문</span>그 집 어묵을 먹으면 귀신이 보인다</p></li>
+    <li><img class="strip" src="images/places/hanbam.webp" alt="" loading="lazy" width="1280" height="256"><b>한밤아파트</b><p>스무 해 된 십오 층 복도식 아파트. 승강기는 한 대</p><p class="rm"><span>소문</span>혼자 탔는데 정원 초과 벨이 울린다. 창밖에 흰 옷의 총각이 선다</p></li>
+    <li><img class="strip" src="images/places/park.webp" alt="" loading="lazy" width="1280" height="256"><b>공원</b><p>작은 근린공원과 끝 칸이 늘 잠긴 화장실</p><p class="rm"><span>소문</span>끝 칸에서 휴지 색을 묻는다</p></li>
+    <li><img class="strip" src="images/places/dalmot.webp" alt="" loading="lazy" width="1280" height="256"><b>달못</b><p>동네 끝의 못. &#x27;수영 금지&#x27; 팻말</p><p class="rm"><span>소문</span>손이 발목을 잡는다</p></li>
+    <li><img class="strip" src="images/places/gangbyeon.webp" alt="" loading="lazy" width="1280" height="256"><b>강변로</b><p>강을 따라 난 자동차 길과 갓길</p><p class="rm"><span>소문</span>선글라스 쓴 남자가 손을 흔든다</p></li>
+    <li><img class="strip" src="images/places/dwitsan.webp" alt="" loading="lazy" width="1280" height="256"><b>뒷산</b><p>등산로 입구와 가로등 하나, 약수터</p><p class="rm"><span>소문</span>아는 목소리가 이름을 부른다</p></li>
+    <li><img class="strip" src="images/places/chooso.webp" alt="" loading="lazy" width="1280" height="256"><b>초소</b><p>뒷산 아래 공사장 옆에 남은 옛 초소</p><p class="rm"><span>소문</span>새벽 두 시에 암구호를 묻는다</p></li>
+    <li><img class="strip" src="images/places/saebyeok.webp" alt="" loading="lazy" width="1280" height="256"><b>새벽의원</b><p>동네의 작은 병원. 삼 층이 밤 병동</p><p class="rm"><span>소문</span>빈 병실에서 호출벨이 울린다</p></li>
+    <li><img class="strip" src="images/places/phone.webp" alt="" loading="lazy" width="1280" height="256"><b>공중전화</b><p>동네에 하나 남은 전화 부스와 빨간 우체통</p><p class="rm"><span>소문</span>밤마다 혼자 울린다. 받으면 안 된다</p></li>
+    <li><img class="strip" src="images/places/shoe.webp" alt="" loading="lazy" width="1280" height="256"><b>구둣방</b><p>낮에는 닫혀 있고 밤에 불이 켜지는 구둣방 골목</p><p class="rm"><span>소문</span>문밖의 신발을 가져간다</p></li>
+    <li><img class="strip" src="images/places/police.webp" alt="" loading="lazy" width="1280" height="256"><b>지구대</b><p>야심지구대</p><p class="rm"><span>소문</span>귀신도 데려간다는 순경이 있다</p></li>
+    <li><img class="strip" src="images/places/radio.webp" alt="" loading="lazy" width="1280" height="256"><b>방송실</b><p>주민센터 옥상의 마을 라디오 &#x27;야심한 밤에&#x27;</p><p class="rm"><span>소문</span>세 시 삼십삼 분의 사연은 산 사람 것이 아니다</p></li>
     <li><b>일터</b><p>당신이 신고서에 적은 밤일의 자리</p><p class="rm you"><span>손님</span>누구든 손님으로 옵니다</p></li>
-    <li><b>내 방</b><p>당신이 자는 곳</p><p class="rm"><span>소문</span>자다가 눈을 뜨면 누가 있다</p></li>
+    <li><img class="strip" src="images/places/room.webp" alt="" loading="lazy" width="1280" height="256"><b>내 방</b><p>당신이 자는 곳</p><p class="rm"><span>소문</span>자다가 눈을 뜨면 누가 있다</p></li>
   </ul>
 
   <h3>당부 쪽지</h3>
@@ -307,7 +311,7 @@ body{text-align:justify}
     <h3>괴담 <small>열셋</small></h3>
     <div class="cards">
       <article class="card" data-id="dahong">
-        <div class="ph" aria-hidden="true"><span>다</span></div>
+        <img class="pic" src="images/people/dahong.webp" alt="다홍" width="800" height="547">
         <div class="cb">
           <h4>다홍 <small>남 · 겉 29</small></h4>
           <p class="seat">골목</p>
@@ -320,7 +324,7 @@ body{text-align:justify}
         </div>
       </article>
       <article class="card" data-id="malnyeon">
-        <div class="ph" aria-hidden="true"><span>말</span></div>
+        <img class="pic" src="images/people/malnyeon.webp" alt="말년" width="800" height="547">
         <div class="cb">
           <h4>말년 <small>남 · 겉 25</small></h4>
           <p class="seat">초소</p>
@@ -333,7 +337,7 @@ body{text-align:justify}
         </div>
       </article>
       <article class="card" data-id="jeongwon">
-        <div class="ph" aria-hidden="true"><span>정</span></div>
+        <img class="pic" src="images/people/jeongwon.webp" alt="정원" width="800" height="547">
         <div class="cb">
           <h4>정원 <small>남 · 겉 29</small></h4>
           <p class="seat">한밤아파트 승강기</p>
@@ -346,7 +350,7 @@ body{text-align:justify}
         </div>
       </article>
       <article class="card" data-id="duru">
-        <div class="ph" aria-hidden="true"><span>두</span></div>
+        <img class="pic" src="images/people/duru.webp" alt="두루" width="800" height="547">
         <div class="cb">
           <h4>두루 <small>남 · 겉 26</small></h4>
           <p class="seat">공원 화장실</p>
@@ -359,7 +363,7 @@ body{text-align:justify}
         </div>
       </article>
       <article class="card" data-id="jambang">
-        <div class="ph" aria-hidden="true"><span>잠</span></div>
+        <img class="pic" src="images/people/jambang.webp" alt="잠방" width="800" height="547">
         <div class="cb">
           <h4>잠방 <small>남 · 겉 30</small></h4>
           <p class="seat">달못, 택시 뒷자리</p>
@@ -372,7 +376,7 @@ body{text-align:justify}
         </div>
       </article>
       <article class="card" data-id="hanjam">
-        <div class="ph" aria-hidden="true"><span>한</span></div>
+        <img class="pic" src="images/people/hanjam.webp" alt="한잠" width="800" height="547">
         <div class="cb">
           <h4>한잠 <small>남 · 겉 31</small></h4>
           <p class="seat">누구의 방이든</p>
@@ -385,7 +389,7 @@ body{text-align:justify}
         </div>
       </article>
       <article class="card" data-id="yagwang">
-        <div class="ph" aria-hidden="true"><span>야</span></div>
+        <img class="pic" src="images/people/yagwang.webp" alt="야광" width="800" height="547">
         <div class="cb">
           <h4>야광 <small>남 · 겉 28</small></h4>
           <p class="seat">구둣방</p>
@@ -398,7 +402,7 @@ body{text-align:justify}
         </div>
       </article>
       <article class="card" data-id="mongdal">
-        <div class="ph" aria-hidden="true"><span>몽</span></div>
+        <img class="pic" src="images/people/mongdal.webp" alt="몽달" width="800" height="547">
         <div class="cb">
           <h4>몽달 <small>남 · 겉 28</small></h4>
           <p class="seat">한밤아파트 옥상과 창밖</p>
@@ -411,7 +415,7 @@ body{text-align:justify}
         </div>
       </article>
       <article class="card" data-id="guwan">
-        <div class="ph" aria-hidden="true"><span>구</span></div>
+        <img class="pic" src="images/people/guwan.webp" alt="구완" width="800" height="547">
         <div class="cb">
           <h4>구완 <small>여 · 겉 34</small></h4>
           <p class="seat">새벽의원 병동</p>
@@ -424,7 +428,7 @@ body{text-align:justify}
         </div>
       </article>
       <article class="card" data-id="meari">
-        <div class="ph" aria-hidden="true"><span>메</span></div>
+        <img class="pic" src="images/people/meari.webp" alt="메아리" width="800" height="547">
         <div class="cb">
           <h4>메아리 <small>남 · 겉 33</small></h4>
           <p class="seat">뒷산</p>
@@ -437,7 +441,7 @@ body{text-align:justify}
         </div>
       </article>
       <article class="card" data-id="yunseul">
-        <div class="ph" aria-hidden="true"><span>윤</span></div>
+        <img class="pic" src="images/people/yunseul.webp" alt="윤슬" width="800" height="547">
         <div class="cb">
           <h4>윤슬 <small>남 · 겉 30</small></h4>
           <p class="seat">강변로</p>
@@ -450,7 +454,7 @@ body{text-align:justify}
         </div>
       </article>
       <article class="card" data-id="anbu">
-        <div class="ph" aria-hidden="true"><span>안</span></div>
+        <img class="pic" src="images/people/anbu.webp" alt="안부" width="800" height="547">
         <div class="cb">
           <h4>안부 <small>남 · 겉 27</small></h4>
           <p class="seat">공중전화</p>
@@ -463,7 +467,7 @@ body{text-align:justify}
         </div>
       </article>
       <article class="card" data-id="saba">
-        <div class="ph" aria-hidden="true"><span>사</span></div>
+        <img class="pic" src="images/people/saba.webp" alt="사바" width="800" height="547">
         <div class="cb">
           <h4>사바 <small>남 · 겉 25</small></h4>
           <p class="seat">밤마실 구석 탁자</p>
@@ -481,7 +485,7 @@ body{text-align:justify}
     <h3>사람 <small>일곱</small></h3>
     <div class="cards">
       <article class="card" data-id="gilbobae">
-        <div class="ph" aria-hidden="true"><span>길</span></div>
+        <img class="pic" src="images/people/gilbobae.webp" alt="길보배" width="800" height="547">
         <div class="cb">
           <h4>길보배 <small>여 · 49</small></h4>
           <p class="seat">밤마실 주인</p>
@@ -494,7 +498,7 @@ body{text-align:justify}
         </div>
       </article>
       <article class="card" data-id="takjihwan">
-        <div class="ph" aria-hidden="true"><span>탁</span></div>
+        <img class="pic" src="images/people/takjihwan.webp" alt="탁지환" width="800" height="547">
         <div class="cb">
           <h4>탁지환 <small>남 · 31</small></h4>
           <p class="seat">야심지구대 순경</p>
@@ -507,7 +511,7 @@ body{text-align:justify}
         </div>
       </article>
       <article class="card" data-id="minhogyeong">
-        <div class="ph" aria-hidden="true"><span>민</span></div>
+        <img class="pic" src="images/people/minhogyeong.webp" alt="민호경" width="800" height="547">
         <div class="cb">
           <h4>민호경 <small>남 · 29</small></h4>
           <p class="seat">괴담 채널 &#x27;야심한 제보&#x27;</p>
@@ -520,7 +524,7 @@ body{text-align:justify}
         </div>
       </article>
       <article class="card" data-id="hwangdeokgi">
-        <div class="ph" aria-hidden="true"><span>황</span></div>
+        <img class="pic" src="images/people/hwangdeokgi.webp" alt="황덕기" width="800" height="547">
         <div class="cb">
           <h4>황덕기 <small>남 · 52</small></h4>
           <p class="seat">개인택시 기사</p>
@@ -533,7 +537,7 @@ body{text-align:justify}
         </div>
       </article>
       <article class="card" data-id="okhaedeun">
-        <div class="ph" aria-hidden="true"><span>옥</span></div>
+        <img class="pic" src="images/people/okhaedeun.webp" alt="옥해든" width="800" height="547">
         <div class="cb">
           <h4>옥해든 <small>여 · 27</small></h4>
           <p class="seat">새벽의원 야간 간호사</p>
@@ -546,7 +550,7 @@ body{text-align:justify}
         </div>
       </article>
       <article class="card" data-id="chuyuno">
-        <div class="ph" aria-hidden="true"><span>추</span></div>
+        <img class="pic" src="images/people/chuyuno.webp" alt="추윤오" width="800" height="547">
         <div class="cb">
           <h4>추윤오 <small>남 · 33</small></h4>
           <p class="seat">마을 라디오 진행자</p>
@@ -559,7 +563,7 @@ body{text-align:justify}
         </div>
       </article>
       <article class="card" data-id="bongseonjae">
-        <div class="ph" aria-hidden="true"><span>봉</span></div>
+        <img class="pic" src="images/people/bongseonjae.webp" alt="봉선재" width="800" height="547">
         <div class="cb">
           <h4>봉선재 <small>남 · 26</small></h4>
           <p class="seat">한밤아파트 야간 경비</p>
